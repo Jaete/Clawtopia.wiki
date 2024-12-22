@@ -14,7 +14,10 @@
 
 ***
 
-### Mudança estrutural: 
+#### Mudança estrutural: 
 Fazer com que a classe seja realmente como uma máquina de estado e o ModeManager que responderá aos sinais, então chamando o método correspondente em cada GameMode, para que não haja sobreposição e evite a verificação que atualmente ocorre:
 
 `if (ModeManager.CurrentMode is not SimulationMode) { return ; }`
+
+## Classe Building:
+Mudar o BuildTickTimer da classe SceneTreeTimer para Timer (que permanece instanciado mesmo quando o tempo acaba), pois está ocorrendo alguns problemas de tentar encontrar o node quando ainda não existe ou algo do tipo.
