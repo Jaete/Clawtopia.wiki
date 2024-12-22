@@ -1,7 +1,11 @@
 # O que é:
 Esta classe representa uma espécie de [máquina de estado](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita), capaz de discernir contexto e definir se o jogador está no momento de simulação (ou seja, dar ordens a unidades, atacar, etc.) ou de construção.
 
-Pode-se dizer também que é um gerenciador de contexto. 
+Pode-se dizer também que é um gerenciador de contexto.
+
+Foi inspirado em The Sims, onde existe o modo simulação, modo construção e modo compra, onde cada modo de jogo tem suas especificações, UI, interações, etc.
+
+Assim sendo, o [Controller](https://github.com/Jaete/Clawtopia/wiki/Controller) emite sinais mas cada estado faz uma coisa diferente com o mesmo sinal recebido.
 
 # Propriedades:
 
