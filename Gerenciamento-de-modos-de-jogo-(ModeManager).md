@@ -1,5 +1,7 @@
 # O que é:
-Esta classe representa uma espécie de [máquina de estado](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita), capaz de discernir contexto e definir se o jogador está no momento de simulação (ou seja, dar ordens a unidades, atacar, etc.) ou de construção. 
+Esta classe representa uma espécie de [máquina de estado](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita), capaz de discernir contexto e definir se o jogador está no momento de simulação (ou seja, dar ordens a unidades, atacar, etc.) ou de construção.
+
+Pode-se dizer também que é um gerenciador de contexto. 
 
 # Propriedades:
 
