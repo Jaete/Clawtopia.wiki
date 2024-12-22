@@ -1,5 +1,7 @@
 # Intenções de mudança (22/12/24):
 
+## Classe ModeManager:
+
 [Linha 73] `Array<Node> nodes = GetNode("/root/Game/LevelManager/Level").GetChildren()`
 
 **Mudar para:** `Array<Node> nodes = CurrentLevel.GetChildren()`
