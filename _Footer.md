@@ -1,13 +1,1 @@
-# Intenções de mudança (22/12/24):
-
-## Classe ModeManager:
-
-[Linha 73] `Array<Node> nodes = GetNode("/root/Game/LevelManager/Level").GetChildren()`
-
-**Mudar para:** `Array<Node> nodes = CurrentLevel.GetChildren()`
-
-***
-
-[Linha 98] `Region = GetNode<NavigationRegion2D>("/root/Game/LevelManager/Level/Navigation")`
-
-**Mudar para:** `Region = CurrentLevel.GetNode<NavigationRegion2D>(Navigation")`
+Documentação e histórico de intenções de mudança (implementados ou descartados) aqui: [Intenções de mudança](https://github.com/Jaete/Clawtopia/wiki/Inten%C3%A7%C3%B5es-de-mudan%C3%A7a)
