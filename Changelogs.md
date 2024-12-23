@@ -1,3 +1,9 @@
+# 23/12/2024:
+Mudança estrutural nos recursos do jogo. Agora são um Dictionary com chave e valor, string e int.
+
+Maiores explicações na [Pull Request #31](https://github.com/Jaete/Clawtopia/pull/47)
+
+
 # 22/12/2024:
 
 ## Classe ModeManager:
@@ -18,6 +24,8 @@
 Fazer com que a classe seja realmente como uma máquina de estado e o ModeManager que responderá aos sinais, então chamando o método correspondente em cada GameMode, para que não haja sobreposição e evite a verificação que atualmente ocorre:
 
 `if (ModeManager.CurrentMode is not SimulationMode) { return ; }`
+
+Maiores detalhes na [Pull Request #45](https://github.com/Jaete/Clawtopia/pull/46)
 
 ## Classe Building:
 Mudar o BuildTickTimer da classe SceneTreeTimer para Timer (que permanece instanciado mesmo quando o tempo acaba), pois está ocorrendo alguns problemas de tentar encontrar o node quando ainda não existe ou algo do tipo.
