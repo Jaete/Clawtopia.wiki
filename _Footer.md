@@ -1,1 +1,1 @@
-## Documentação e histórico de intenções de mudança (implementados ou descartados) aqui: [Intenções de mudança](https://github.com/Jaete/Clawtopia/wiki/Inten%C3%A7%C3%B5es-de-mudan%C3%A7a)
+## Documentação e histórico de intenções de mudança (implementados ou descartados) aqui: [Changelog]https://github.com/Jaete/Clawtopia/wiki/Inten%C3%A7%C3%B5es-de-mudan%C3%A7a)
