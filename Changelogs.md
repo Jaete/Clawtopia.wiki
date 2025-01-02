@@ -1,3 +1,8 @@
+# 01/01/2025:
+Adiciona a coleta de recursos para os que estavam faltando, Catnip e Areia. Implementa o novo modelo de recursos para o aliado usar.
+
+Maiores explicações na [Pull Request #20](https://github.com/Jaete/Clawtopia/pull/49)
+
 # 23/12/2024:
 Mudança estrutural nos recursos do jogo. Agora são um Dictionary com chave e valor, string e int.
 
