@@ -1,3 +1,8 @@
+#11/05/2025:
+- Bugs corrigidos:
+ - [PR 64](https://github.com/Jaete/Clawtopia/pull/65)
+ - [PR 62](https://github.com/Jaete/Clawtopia/pull/63)
+
 # 01/01/2025:
 Adiciona a coleta de recursos para os que estavam faltando, Catnip e Areia. Implementa o novo modelo de recursos para o aliado usar.
 
